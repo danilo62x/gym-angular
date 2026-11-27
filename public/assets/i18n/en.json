@@ -1,0 +1,471 @@
+{
+  "brand": "Iron Fit",
+  "common": {
+    "search": "Search",
+    "noResults": "No results found",
+    "previous": "Previous",
+    "next": "Next",
+    "viewAll": "View all",
+    "save": "Save",
+    "cancel": "Cancel",
+    "edit": "Edit",
+    "delete": "Delete",
+    "close": "Close",
+    "confirm": "Confirm",
+    "create": "Create",
+    "theme": "Theme",
+    "loading": "Loading...",
+    "all": "All",
+    "of": "of",
+    "perMonth": "/mo",
+    "min": "min"
+  },
+  "nav": {
+    "modalities": "Classes",
+    "plans": "Plans",
+    "about": "About",
+    "contact": "Contact",
+    "login": "Sign in",
+    "getStarted": "Join now",
+    "dashboard": "Dashboard"
+  },
+  "weekdays": {
+    "short": ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"],
+    "long": ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"]
+  },
+  "modalities": {
+    "musculacao": "Weight training",
+    "crossfit": "CrossFit",
+    "spinning": "Spinning",
+    "yoga": "Yoga",
+    "pilates": "Pilates",
+    "funcional": "Functional",
+    "jumpfit": "Jump Fit",
+    "natacao": "Swimming",
+    "boxe": "Boxing",
+    "danca": "Dance"
+  },
+  "goals": {
+    "emagrecimento": "Weight loss",
+    "hipertrofia": "Muscle gain",
+    "condicionamento": "Conditioning",
+    "saude": "Health & wellness",
+    "forca": "Strength"
+  },
+  "planPeriods": {
+    "mensal": "Monthly",
+    "trimestral": "Quarterly",
+    "anual": "Annual"
+  },
+  "studentStatus": {
+    "ativo": "Active",
+    "inadimplente": "Overdue",
+    "inativo": "Inactive"
+  },
+  "paymentStatus": {
+    "pago": "Paid",
+    "pendente": "Pending",
+    "atrasado": "Overdue"
+  },
+  "workoutLevel": {
+    "iniciante": "Beginner",
+    "intermediario": "Intermediate",
+    "avancado": "Advanced"
+  },
+  "landing": {
+    "hero": {
+      "badge": "Your best self starts here",
+      "title": "Train hard. Live better.",
+      "subtitle": "Full structure, classes for every level and professional coaching. Join Iron Fit and transform your body and your routine.",
+      "ctaPrimary": "Join now",
+      "ctaSecondary": "See plans",
+      "stat1": "active members",
+      "stat2": "class types",
+      "stat3": "weekly hours",
+      "stat4": "average rating"
+    },
+    "modalities": {
+      "title": "Classes for every goal",
+      "subtitle": "From strength training to wellness, find the class that fits you."
+    },
+    "structure": {
+      "title": "Top-tier facilities",
+      "subtitle": "Brand-new equipment, climate control and a space built for performance.",
+      "items": [
+        { "title": "Weight room", "desc": "State-of-the-art machines and a complete free-weight area." },
+        { "title": "Class studios", "desc": "Dedicated rooms for spinning, yoga, functional and dance." },
+        { "title": "Premium locker rooms", "desc": "Lockers, heated showers and a lounge area." },
+        { "title": "Training app", "desc": "Your workout, attendance and check-in in your pocket." }
+      ]
+    },
+    "plansTitle": "Plans that fit you",
+    "plansSubtitle": "Pick the plan that matches your routine. No hidden commitment.",
+    "testimonials": {
+      "title": "Members recommend us",
+      "items": [
+        { "name": "Camila R.", "role": "Member for 2 years", "text": "I lost 12kg and gained energy. The coaches follow every workout closely." },
+        { "name": "Marcos T.", "role": "CrossFit", "text": "Best box in town. Amazing community and flawless structure." },
+        { "name": "Júlia S.", "role": "Yoga & Pilates", "text": "The studios are beautiful and the classes renew my whole week." }
+      ]
+    },
+    "cta": {
+      "title": "Ready to start?",
+      "subtitle": "Free trial class. Join today and train this week.",
+      "button": "I want to join"
+    },
+    "hours": {
+      "title": "Hours & location",
+      "weekdays": "Mon to Fri",
+      "weekdaysHours": "5:30am — 11:00pm",
+      "saturday": "Saturday",
+      "saturdayHours": "8:00am — 6:00pm",
+      "sunday": "Sunday",
+      "sundayHours": "8:00am — 2:00pm",
+      "address": "1000 Paulista Ave — São Paulo, SP",
+      "phone": "(11) 4002-8922"
+    },
+    "footer": {
+      "tagline": "A complete gym with weight training, group classes and professional coaching.",
+      "rights": "All rights reserved.",
+      "docs": "Classes",
+      "help": "Help",
+      "privacy": "Privacy"
+    }
+  },
+  "plansPage": {
+    "title": "Our plans",
+    "subtitle": "Flexible and transparent. The longer the term, the lower the monthly price.",
+    "compareTitle": "Plan comparison",
+    "feature": "Feature",
+    "choose": "Choose plan",
+    "popular": "Most popular",
+    "includedModalities": "Included classes",
+    "billedPeriod": "Billed {{value}} ({{period}})"
+  },
+  "plans": {
+    "features": {
+      "gym": "Weight room access",
+      "app": "Training app",
+      "lockers": "Locker room",
+      "classes": "Group classes",
+      "assessment": "Fitness assessment",
+      "personal": "Personal trainer included",
+      "nutrition": "Nutrition coaching"
+    }
+  },
+  "modalitiesPage": {
+    "title": "Classes & schedule",
+    "subtitle": "Check available classes and the full weekly schedule.",
+    "scheduleTitle": "Weekly class schedule",
+    "withInstructor": "with {{name}}",
+    "spotsLeft": "{{count}} spots",
+    "full": "Full"
+  },
+  "about": {
+    "title": "About Iron Fit",
+    "subtitle": "More than a gym — a community dedicated to your progress.",
+    "storyTitle": "Our story",
+    "story": "Since 2014, Iron Fit has believed that training is an act of self-care. We started with a single weight room and today we are a reference in structure, classes and personalized coaching.",
+    "missionTitle": "Mission",
+    "mission": "Make training accessible, effective and enjoyable for every level.",
+    "valuesTitle": "Values",
+    "values": ["Welcoming", "Technical excellence", "Community", "Real results"],
+    "teamTitle": "Our coaching team",
+    "teamSubtitle": "Certified professionals passionate about what they do."
+  },
+  "contact": {
+    "title": "Get in touch",
+    "subtitle": "Ask a question or schedule a visit. We reply fast.",
+    "name": "Name",
+    "email": "Email",
+    "phone": "Phone",
+    "message": "Message",
+    "send": "Send message",
+    "sent": "Message sent! We'll get back to you soon.",
+    "infoTitle": "Information",
+    "visitTitle": "Pay us a visit"
+  },
+  "auth": {
+    "loginTitle": "Sign in to your account",
+    "loginSubtitle": "Access the gym management dashboard.",
+    "registerTitle": "Create account",
+    "registerSubtitle": "Start managing your gym in minutes.",
+    "forgotTitle": "Reset password",
+    "forgotSubtitle": "We'll send a recovery link to your email.",
+    "name": "Full name",
+    "email": "Email",
+    "password": "Password",
+    "remember": "Remember me",
+    "forgot": "Forgot password?",
+    "loginCta": "Sign in",
+    "loggingIn": "Signing in...",
+    "registerCta": "Create account",
+    "noAccount": "No account?",
+    "hasAccount": "Already have an account?",
+    "loginHere": "Sign in",
+    "loginError": "Could not sign in. Please try again.",
+    "loginSuccess": "Welcome back!",
+    "registerSuccess": "Account created successfully!",
+    "sendLink": "Send link",
+    "linkSent": "Recovery link sent!",
+    "backToLogin": "Back to sign in",
+    "demoTitle": "Demo account",
+    "demoHint": "Any email and password also work."
+  },
+  "appNav": {
+    "main": "Main",
+    "management": "Management",
+    "operation": "Operations",
+    "dashboard": "Dashboard",
+    "students": "Members",
+    "plans": "Plans & Enrollments",
+    "classes": "Class Schedule",
+    "workouts": "Workouts",
+    "checkin": "Check-in",
+    "finance": "Finance",
+    "settings": "Settings",
+    "collapse": "Collapse menu",
+    "logout": "Sign out",
+    "searchPlaceholder": "Search member, class...",
+    "notifications": "Notifications",
+    "proTitle": "Iron Fit Pro",
+    "proDesc": "Advanced reports and white-label app",
+    "viewPlans": "View finance"
+  },
+  "notifications": {
+    "payment": "Payment received from {{name}}",
+    "newStudent": "New enrollment: {{name}}",
+    "classFull": "Class full: {{name}}"
+  },
+  "dashboard": {
+    "title": "Dashboard",
+    "welcome": "Hi, {{name}} — here's today's gym summary.",
+    "kpis": {
+      "activeStudents": "Active members",
+      "checkinsToday": "Check-ins today",
+      "revenue": "Monthly revenue",
+      "retention": "Retention rate"
+    },
+    "frequencyTitle": "Attendance (last 14 days)",
+    "frequencyLegend": "Check-ins",
+    "modalitiesTitle": "Popular classes",
+    "dueSoonTitle": "Upcoming due dates",
+    "birthdaysTitle": "Birthdays this month",
+    "recentCheckins": "Recent check-ins",
+    "noDueSoon": "No due dates in the coming days.",
+    "noBirthdays": "No birthdays around here.",
+    "noCheckins": "No check-ins registered today.",
+    "dueOn": "Due on the {{day}}",
+    "viewStudents": "View members"
+  },
+  "students": {
+    "title": "Members",
+    "subtitle": "Manage enrollments, plans and follow-up.",
+    "new": "New member",
+    "added": "Member created!",
+    "updated": "Member updated!",
+    "removed": "Member removed.",
+    "columns": {
+      "name": "Member",
+      "plan": "Plan",
+      "status": "Status",
+      "frequency": "Attendance",
+      "due": "Due date",
+      "goal": "Goal"
+    },
+    "filters": {
+      "allStatuses": "All statuses",
+      "allPlans": "All plans"
+    },
+    "checkinsLast30": "{{count}} check-ins / 30d",
+    "form": {
+      "name": "Full name",
+      "email": "Email",
+      "phone": "Phone",
+      "plan": "Plan",
+      "status": "Status",
+      "goal": "Goal",
+      "dueDay": "Due day",
+      "birthDate": "Date of birth",
+      "enrolledAt": "Enrollment date"
+    },
+    "newTitle": "Add member",
+    "editTitle": "Edit member"
+  },
+  "drawer": {
+    "profile": "Member profile",
+    "tabOverview": "Overview",
+    "tabWorkout": "Workout",
+    "tabFrequency": "Attendance",
+    "tabFinance": "Finance",
+    "member": "Member since {{date}}",
+    "goal": "Goal",
+    "plan": "Plan",
+    "dueDay": "Due date",
+    "frequency": "Attendance (30d)",
+    "assignedWorkout": "Assigned workout",
+    "noWorkout": "No workout assigned.",
+    "assignWorkout": "Assign workout",
+    "lastCheckins": "Recent check-ins",
+    "noCheckinsStudent": "No check-ins registered.",
+    "paymentHistory": "Payment history",
+    "viewFull": "View full profile"
+  },
+  "plansAdmin": {
+    "title": "Plans & Enrollments",
+    "subtitle": "Manage offered plans and member enrollments.",
+    "tabPlans": "Plans",
+    "tabEnrollments": "Enrollments",
+    "newPlan": "New plan",
+    "planUpdated": "Plan updated!",
+    "planAdded": "Plan created!",
+    "enrolled": "Enrollment updated!",
+    "activeStudents": "{{count}} members",
+    "enrollTitle": "Manage enrollment",
+    "changePlan": "Change plan",
+    "form": {
+      "name": "Plan name",
+      "period": "Period",
+      "price": "Total price",
+      "monthly": "Monthly equivalent"
+    }
+  },
+  "classes": {
+    "title": "Class Schedule",
+    "subtitle": "Weekly class grid, capacity and bookings.",
+    "new": "New class",
+    "added": "Class created!",
+    "booked": "Booking confirmed!",
+    "full": "Class is full.",
+    "canceled": "Booking canceled.",
+    "book": "Book",
+    "cancel": "Cancel booking",
+    "occupancy": "{{enrolled}}/{{capacity}} spots",
+    "instructor": "Instructor",
+    "room": "Room",
+    "noClasses": "No classes on this day.",
+    "detailTitle": "Class details",
+    "form": {
+      "modality": "Class type",
+      "instructor": "Instructor",
+      "weekday": "Weekday",
+      "start": "Start time",
+      "duration": "Duration (min)",
+      "capacity": "Capacity",
+      "room": "Room"
+    }
+  },
+  "workouts": {
+    "title": "Workouts",
+    "subtitle": "Create and assign workout sheets to members.",
+    "new": "New sheet",
+    "added": "Sheet created!",
+    "updated": "Sheet updated!",
+    "assigned": "Sheet assigned to member!",
+    "exercises": "exercises",
+    "sets": "sets",
+    "reps": "reps",
+    "rest": "Rest {{sec}}s",
+    "level": "Level",
+    "focus": "Focus",
+    "split": "Split",
+    "assignTo": "Assign to member",
+    "viewExercises": "View exercises",
+    "exerciseList": "Exercise list",
+    "form": {
+      "name": "Sheet name",
+      "focus": "Focus",
+      "level": "Level",
+      "split": "Split (e.g. A, Push)"
+    }
+  },
+  "checkin": {
+    "title": "Check-in",
+    "subtitle": "Register member arrivals at the gym.",
+    "searchPlaceholder": "Search member by name or email...",
+    "register": "Register check-in",
+    "done": "Check-in for {{name}} registered!",
+    "todayTitle": "Today's check-ins",
+    "todayCount": "{{count}} entries today",
+    "noToday": "No check-ins yet today.",
+    "blockedStatus": "Member {{status}} — please review the situation.",
+    "scanHint": "Tap the member or use the QR Code reader at the turnstile.",
+    "at": "at {{time}}"
+  },
+  "finance": {
+    "title": "Finance",
+    "subtitle": "Memberships, overdue payments and revenue.",
+    "kpis": {
+      "revenue": "Monthly revenue",
+      "received": "Received",
+      "pending": "To receive",
+      "overdue": "Overdue"
+    },
+    "received": "Payment registered!",
+    "competence": "Period",
+    "registerPayment": "Register payment",
+    "columns": {
+      "student": "Member",
+      "competence": "Period",
+      "due": "Due date",
+      "amount": "Amount",
+      "status": "Status"
+    },
+    "filters": {
+      "allStatuses": "All statuses"
+    }
+  },
+  "settings": {
+    "title": "Settings",
+    "subtitle": "Adjust your profile, gym details and notifications.",
+    "saved": "Settings saved!",
+    "tabProfile": "Profile",
+    "tabGym": "Gym",
+    "tabNotifications": "Notifications",
+    "profile": {
+      "name": "Name",
+      "email": "Email",
+      "role": "Role",
+      "phone": "Phone"
+    },
+    "gym": {
+      "name": "Gym name",
+      "address": "Address",
+      "phone": "Phone",
+      "openHours": "Opening hours"
+    },
+    "notifications": {
+      "newStudent": "New enrollments",
+      "newStudentDesc": "Notify when a member enrolls.",
+      "payments": "Payments",
+      "paymentsDesc": "Receive payment and overdue alerts.",
+      "classFull": "Full classes",
+      "classFullDesc": "Notify when a class reaches capacity.",
+      "marketing": "News & tips",
+      "marketingDesc": "Receive emails with platform news."
+    }
+  },
+  "instructors": {
+    "bios": {
+      "rafael": "Specialist in weight training and strength, 10 years of experience.",
+      "camila": "Yoga and pilates instructor with international certification.",
+      "bruno": "CrossFit level 2 coach and functional trainer.",
+      "patricia": "Reference in spinning and high-intensity classes.",
+      "diego": "Former boxer, focused on conditioning and technique.",
+      "leticia": "Choreographer and dance and jump fit instructor."
+    }
+  },
+  "notFound": {
+    "title": "Page not found",
+    "subtitle": "The page you're looking for doesn't exist or has moved.",
+    "back": "Back to home",
+    "dashboard": "Go to dashboard"
+  },
+  "cookie": {
+    "title": "We use cookies",
+    "desc": "We use cookies to improve your experience.",
+    "policy": "Privacy policy",
+    "accept": "Accept",
+    "decline": "Decline"
+  }
+}

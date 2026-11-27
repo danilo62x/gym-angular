@@ -1,0 +1,471 @@
+{
+  "brand": "Iron Fit",
+  "common": {
+    "search": "Buscar",
+    "noResults": "No se encontraron resultados",
+    "previous": "Anterior",
+    "next": "Siguiente",
+    "viewAll": "Ver todo",
+    "save": "Guardar",
+    "cancel": "Cancelar",
+    "edit": "Editar",
+    "delete": "Eliminar",
+    "close": "Cerrar",
+    "confirm": "Confirmar",
+    "create": "Crear",
+    "theme": "Tema",
+    "loading": "Cargando...",
+    "all": "Todos",
+    "of": "de",
+    "perMonth": "/mes",
+    "min": "min"
+  },
+  "nav": {
+    "modalities": "Clases",
+    "plans": "Planes",
+    "about": "Nosotros",
+    "contact": "Contacto",
+    "login": "Entrar",
+    "getStarted": "Inscríbete",
+    "dashboard": "Panel"
+  },
+  "weekdays": {
+    "short": ["Dom", "Lun", "Mar", "Mié", "Jue", "Vie", "Sáb"],
+    "long": ["Domingo", "Lunes", "Martes", "Miércoles", "Jueves", "Viernes", "Sábado"]
+  },
+  "modalities": {
+    "musculacao": "Musculación",
+    "crossfit": "CrossFit",
+    "spinning": "Spinning",
+    "yoga": "Yoga",
+    "pilates": "Pilates",
+    "funcional": "Funcional",
+    "jumpfit": "Jump Fit",
+    "natacao": "Natación",
+    "boxe": "Boxeo",
+    "danca": "Baile"
+  },
+  "goals": {
+    "emagrecimento": "Pérdida de peso",
+    "hipertrofia": "Hipertrofia",
+    "condicionamento": "Acondicionamiento",
+    "saude": "Salud y bienestar",
+    "forca": "Fuerza"
+  },
+  "planPeriods": {
+    "mensal": "Mensual",
+    "trimestral": "Trimestral",
+    "anual": "Anual"
+  },
+  "studentStatus": {
+    "ativo": "Activo",
+    "inadimplente": "Moroso",
+    "inativo": "Inactivo"
+  },
+  "paymentStatus": {
+    "pago": "Pagado",
+    "pendente": "Pendiente",
+    "atrasado": "Atrasado"
+  },
+  "workoutLevel": {
+    "iniciante": "Principiante",
+    "intermediario": "Intermedio",
+    "avancado": "Avanzado"
+  },
+  "landing": {
+    "hero": {
+      "badge": "Tu mejor versión empieza aquí",
+      "title": "Entrena fuerte. Vive mejor.",
+      "subtitle": "Instalaciones completas, clases para todos los niveles y acompañamiento profesional. Inscríbete en Iron Fit y transforma tu cuerpo y tu rutina.",
+      "ctaPrimary": "Inscríbete ahora",
+      "ctaSecondary": "Ver planes",
+      "stat1": "socios activos",
+      "stat2": "tipos de clase",
+      "stat3": "horas semanales",
+      "stat4": "valoración media"
+    },
+    "modalities": {
+      "title": "Clases para cada objetivo",
+      "subtitle": "Del entrenamiento de fuerza al bienestar, encuentra la clase ideal para ti."
+    },
+    "structure": {
+      "title": "Instalaciones de primer nivel",
+      "subtitle": "Equipos nuevos, climatización y un espacio pensado para tu rendimiento.",
+      "items": [
+        { "title": "Sala de musculación", "desc": "Máquinas de última generación y zona completa de peso libre." },
+        { "title": "Estudios de clase", "desc": "Salas dedicadas a spinning, yoga, funcional y baile." },
+        { "title": "Vestuarios premium", "desc": "Taquillas, duchas con agua caliente y zona de descanso." },
+        { "title": "App de entrenamiento", "desc": "Tu rutina, asistencia y check-in en tu bolsillo." }
+      ]
+    },
+    "plansTitle": "Planes a tu medida",
+    "plansSubtitle": "Elige el plan que se adapta a tu rutina. Sin permanencia oculta.",
+    "testimonials": {
+      "title": "Quienes entrenan, recomiendan",
+      "items": [
+        { "name": "Camila R.", "role": "Socia hace 2 años", "text": "Perdí 12kg y gané energía. Los entrenadores siguen cada entrenamiento de cerca." },
+        { "name": "Marcos T.", "role": "CrossFit", "text": "El mejor box de la ciudad. Comunidad increíble e instalaciones impecables." },
+        { "name": "Júlia S.", "role": "Yoga y Pilates", "text": "Los estudios son hermosos y las clases renuevan toda mi semana." }
+      ]
+    },
+    "cta": {
+      "title": "¿Listo para empezar?",
+      "subtitle": "Clase de prueba gratis. Inscríbete hoy y entrena esta semana.",
+      "button": "Quiero inscribirme"
+    },
+    "hours": {
+      "title": "Horario y dirección",
+      "weekdays": "Lun a Vie",
+      "weekdaysHours": "05:30 — 23:00",
+      "saturday": "Sábado",
+      "saturdayHours": "08:00 — 18:00",
+      "sunday": "Domingo",
+      "sundayHours": "08:00 — 14:00",
+      "address": "Av. Paulista, 1000 — São Paulo, SP",
+      "phone": "(11) 4002-8922"
+    },
+    "footer": {
+      "tagline": "Gimnasio completo con musculación, clases grupales y acompañamiento profesional.",
+      "rights": "Todos los derechos reservados.",
+      "docs": "Clases",
+      "help": "Ayuda",
+      "privacy": "Privacidad"
+    }
+  },
+  "plansPage": {
+    "title": "Nuestros planes",
+    "subtitle": "Flexibles y transparentes. Cuanto mayor el periodo, menor la mensualidad.",
+    "compareTitle": "Comparativa de planes",
+    "feature": "Característica",
+    "choose": "Elegir plan",
+    "popular": "Más popular",
+    "includedModalities": "Clases incluidas",
+    "billedPeriod": "Facturado {{value}} ({{period}})"
+  },
+  "plans": {
+    "features": {
+      "gym": "Acceso a musculación",
+      "app": "App de entrenamiento",
+      "lockers": "Vestuario y taquilla",
+      "classes": "Clases grupales",
+      "assessment": "Evaluación física",
+      "personal": "Entrenador personal incluido",
+      "nutrition": "Acompañamiento nutricional"
+    }
+  },
+  "modalitiesPage": {
+    "title": "Clases y horarios",
+    "subtitle": "Consulta las clases disponibles y el horario semanal completo.",
+    "scheduleTitle": "Horario semanal de clases",
+    "withInstructor": "con {{name}}",
+    "spotsLeft": "{{count}} plazas",
+    "full": "Completa"
+  },
+  "about": {
+    "title": "Sobre Iron Fit",
+    "subtitle": "Más que un gimnasio, una comunidad dedicada a tu evolución.",
+    "storyTitle": "Nuestra historia",
+    "story": "Desde 2014, Iron Fit cree que entrenar es un acto de cuidado. Comenzamos con una sala de musculación y hoy somos referencia en instalaciones, clases y acompañamiento personalizado.",
+    "missionTitle": "Misión",
+    "mission": "Hacer que el entrenamiento sea accesible, eficaz y placentero para todos los niveles.",
+    "valuesTitle": "Valores",
+    "values": ["Acogida", "Excelencia técnica", "Comunidad", "Resultados reales"],
+    "teamTitle": "Nuestro equipo de entrenadores",
+    "teamSubtitle": "Profesionales certificados y apasionados por lo que hacen."
+  },
+  "contact": {
+    "title": "Contáctanos",
+    "subtitle": "Resuelve tus dudas o agenda una visita. Respondemos rápido.",
+    "name": "Nombre",
+    "email": "Correo",
+    "phone": "Teléfono",
+    "message": "Mensaje",
+    "send": "Enviar mensaje",
+    "sent": "¡Mensaje enviado! Pronto te responderemos.",
+    "infoTitle": "Información",
+    "visitTitle": "Haz una visita"
+  },
+  "auth": {
+    "loginTitle": "Accede a tu cuenta",
+    "loginSubtitle": "Entra al panel de gestión del gimnasio.",
+    "registerTitle": "Crear cuenta",
+    "registerSubtitle": "Empieza a gestionar tu gimnasio en minutos.",
+    "forgotTitle": "Recuperar contraseña",
+    "forgotSubtitle": "Enviaremos un enlace de recuperación a tu correo.",
+    "name": "Nombre completo",
+    "email": "Correo",
+    "password": "Contraseña",
+    "remember": "Recordarme",
+    "forgot": "¿Olvidaste la contraseña?",
+    "loginCta": "Entrar",
+    "loggingIn": "Entrando...",
+    "registerCta": "Crear cuenta",
+    "noAccount": "¿No tienes cuenta?",
+    "hasAccount": "¿Ya tienes cuenta?",
+    "loginHere": "Entrar",
+    "loginError": "No se pudo entrar. Inténtalo de nuevo.",
+    "loginSuccess": "¡Bienvenido de vuelta!",
+    "registerSuccess": "¡Cuenta creada con éxito!",
+    "sendLink": "Enviar enlace",
+    "linkSent": "¡Enlace de recuperación enviado!",
+    "backToLogin": "Volver al inicio de sesión",
+    "demoTitle": "Cuenta demo",
+    "demoHint": "Cualquier correo y contraseña también funcionan."
+  },
+  "appNav": {
+    "main": "Principal",
+    "management": "Gestión",
+    "operation": "Operación",
+    "dashboard": "Panel",
+    "students": "Socios",
+    "plans": "Planes y Matrículas",
+    "classes": "Horario de Clases",
+    "workouts": "Entrenamientos",
+    "checkin": "Check-in",
+    "finance": "Finanzas",
+    "settings": "Ajustes",
+    "collapse": "Contraer menú",
+    "logout": "Salir",
+    "searchPlaceholder": "Buscar socio, clase...",
+    "notifications": "Notificaciones",
+    "proTitle": "Iron Fit Pro",
+    "proDesc": "Informes avanzados y app de marca blanca",
+    "viewPlans": "Ver finanzas"
+  },
+  "notifications": {
+    "payment": "Pago recibido de {{name}}",
+    "newStudent": "Nueva matrícula: {{name}}",
+    "classFull": "Clase completa: {{name}}"
+  },
+  "dashboard": {
+    "title": "Panel",
+    "welcome": "Hola, {{name}} — aquí está el resumen del gimnasio hoy.",
+    "kpis": {
+      "activeStudents": "Socios activos",
+      "checkinsToday": "Check-ins hoy",
+      "revenue": "Ingresos del mes",
+      "retention": "Tasa de retención"
+    },
+    "frequencyTitle": "Asistencia (últimos 14 días)",
+    "frequencyLegend": "Check-ins",
+    "modalitiesTitle": "Clases populares",
+    "dueSoonTitle": "Vencimientos próximos",
+    "birthdaysTitle": "Cumpleaños del mes",
+    "recentCheckins": "Check-ins recientes",
+    "noDueSoon": "Sin vencimientos en los próximos días.",
+    "noBirthdays": "Ningún cumpleaños por aquí.",
+    "noCheckins": "Sin check-ins registrados hoy.",
+    "dueOn": "Vence el día {{day}}",
+    "viewStudents": "Ver socios"
+  },
+  "students": {
+    "title": "Socios",
+    "subtitle": "Gestiona matrículas, planes y seguimiento.",
+    "new": "Nuevo socio",
+    "added": "¡Socio registrado!",
+    "updated": "¡Socio actualizado!",
+    "removed": "Socio eliminado.",
+    "columns": {
+      "name": "Socio",
+      "plan": "Plan",
+      "status": "Estado",
+      "frequency": "Asistencia",
+      "due": "Vencimiento",
+      "goal": "Objetivo"
+    },
+    "filters": {
+      "allStatuses": "Todos los estados",
+      "allPlans": "Todos los planes"
+    },
+    "checkinsLast30": "{{count}} check-ins / 30d",
+    "form": {
+      "name": "Nombre completo",
+      "email": "Correo",
+      "phone": "Teléfono",
+      "plan": "Plan",
+      "status": "Estado",
+      "goal": "Objetivo",
+      "dueDay": "Día de vencimiento",
+      "birthDate": "Fecha de nacimiento",
+      "enrolledAt": "Fecha de matrícula"
+    },
+    "newTitle": "Registrar socio",
+    "editTitle": "Editar socio"
+  },
+  "drawer": {
+    "profile": "Perfil del socio",
+    "tabOverview": "Resumen",
+    "tabWorkout": "Entrenamiento",
+    "tabFrequency": "Asistencia",
+    "tabFinance": "Finanzas",
+    "member": "Socio desde {{date}}",
+    "goal": "Objetivo",
+    "plan": "Plan",
+    "dueDay": "Vencimiento",
+    "frequency": "Asistencia (30d)",
+    "assignedWorkout": "Ficha asignada",
+    "noWorkout": "Ninguna ficha asignada.",
+    "assignWorkout": "Asignar ficha",
+    "lastCheckins": "Últimos check-ins",
+    "noCheckinsStudent": "Sin check-ins registrados.",
+    "paymentHistory": "Historial de pagos",
+    "viewFull": "Ver perfil completo"
+  },
+  "plansAdmin": {
+    "title": "Planes y Matrículas",
+    "subtitle": "Gestiona los planes ofrecidos y las matrículas de los socios.",
+    "tabPlans": "Planes",
+    "tabEnrollments": "Matrículas",
+    "newPlan": "Nuevo plan",
+    "planUpdated": "¡Plan actualizado!",
+    "planAdded": "¡Plan creado!",
+    "enrolled": "¡Matrícula actualizada!",
+    "activeStudents": "{{count}} socios",
+    "enrollTitle": "Gestionar matrícula",
+    "changePlan": "Cambiar plan",
+    "form": {
+      "name": "Nombre del plan",
+      "period": "Periodo",
+      "price": "Precio total",
+      "monthly": "Equivalente mensual"
+    }
+  },
+  "classes": {
+    "title": "Horario de Clases",
+    "subtitle": "Cuadrícula semanal de clases, aforo y reservas.",
+    "new": "Nueva clase",
+    "added": "¡Clase creada!",
+    "booked": "¡Reserva confirmada!",
+    "full": "Clase completa.",
+    "canceled": "Reserva cancelada.",
+    "book": "Reservar",
+    "cancel": "Cancelar reserva",
+    "occupancy": "{{enrolled}}/{{capacity}} plazas",
+    "instructor": "Instructor",
+    "room": "Sala",
+    "noClasses": "Sin clases este día.",
+    "detailTitle": "Detalles de la clase",
+    "form": {
+      "modality": "Tipo de clase",
+      "instructor": "Instructor",
+      "weekday": "Día de la semana",
+      "start": "Hora de inicio",
+      "duration": "Duración (min)",
+      "capacity": "Aforo",
+      "room": "Sala"
+    }
+  },
+  "workouts": {
+    "title": "Entrenamientos",
+    "subtitle": "Crea y asigna fichas de entrenamiento a los socios.",
+    "new": "Nueva ficha",
+    "added": "¡Ficha creada!",
+    "updated": "¡Ficha actualizada!",
+    "assigned": "¡Ficha asignada al socio!",
+    "exercises": "ejercicios",
+    "sets": "series",
+    "reps": "reps",
+    "rest": "Descanso {{sec}}s",
+    "level": "Nivel",
+    "focus": "Enfoque",
+    "split": "División",
+    "assignTo": "Asignar a socio",
+    "viewExercises": "Ver ejercicios",
+    "exerciseList": "Lista de ejercicios",
+    "form": {
+      "name": "Nombre de la ficha",
+      "focus": "Enfoque",
+      "level": "Nivel",
+      "split": "División (ej.: A, Push)"
+    }
+  },
+  "checkin": {
+    "title": "Check-in",
+    "subtitle": "Registra la entrada de los socios al gimnasio.",
+    "searchPlaceholder": "Buscar socio por nombre o correo...",
+    "register": "Registrar check-in",
+    "done": "¡Check-in de {{name}} registrado!",
+    "todayTitle": "Check-ins de hoy",
+    "todayCount": "{{count}} entradas hoy",
+    "noToday": "Aún no hay check-ins hoy.",
+    "blockedStatus": "Socio {{status}} — revisa la situación.",
+    "scanHint": "Toca el socio o usa el lector de QR en el torniquete.",
+    "at": "a las {{time}}"
+  },
+  "finance": {
+    "title": "Finanzas",
+    "subtitle": "Mensualidades, morosidad e ingresos.",
+    "kpis": {
+      "revenue": "Ingresos del mes",
+      "received": "Recibido",
+      "pending": "Por recibir",
+      "overdue": "Morosidad"
+    },
+    "received": "¡Pago registrado!",
+    "competence": "Periodo",
+    "registerPayment": "Registrar pago",
+    "columns": {
+      "student": "Socio",
+      "competence": "Periodo",
+      "due": "Vencimiento",
+      "amount": "Importe",
+      "status": "Estado"
+    },
+    "filters": {
+      "allStatuses": "Todos los estados"
+    }
+  },
+  "settings": {
+    "title": "Ajustes",
+    "subtitle": "Ajusta tu perfil, datos del gimnasio y notificaciones.",
+    "saved": "¡Ajustes guardados!",
+    "tabProfile": "Perfil",
+    "tabGym": "Gimnasio",
+    "tabNotifications": "Notificaciones",
+    "profile": {
+      "name": "Nombre",
+      "email": "Correo",
+      "role": "Cargo",
+      "phone": "Teléfono"
+    },
+    "gym": {
+      "name": "Nombre del gimnasio",
+      "address": "Dirección",
+      "phone": "Teléfono",
+      "openHours": "Horario de apertura"
+    },
+    "notifications": {
+      "newStudent": "Nuevas matrículas",
+      "newStudentDesc": "Avisar cuando un socio se matricule.",
+      "payments": "Pagos",
+      "paymentsDesc": "Recibir alertas de pagos y atrasos.",
+      "classFull": "Clases completas",
+      "classFullDesc": "Notificar cuando una clase alcance el aforo.",
+      "marketing": "Novedades y consejos",
+      "marketingDesc": "Recibir correos con novedades de la plataforma."
+    }
+  },
+  "instructors": {
+    "bios": {
+      "rafael": "Especialista en musculación y fuerza, 10 años de experiencia.",
+      "camila": "Instructora de yoga y pilates con formación internacional.",
+      "bruno": "Coach de CrossFit nivel 2 y entrenador funcional.",
+      "patricia": "Referente en spinning y clases de alta intensidad.",
+      "diego": "Exboxeador, enfocado en acondicionamiento y técnica.",
+      "leticia": "Coreógrafa e instructora de baile y jump fit."
+    }
+  },
+  "notFound": {
+    "title": "Página no encontrada",
+    "subtitle": "La página que buscas no existe o fue movida.",
+    "back": "Volver al inicio",
+    "dashboard": "Ir al panel"
+  },
+  "cookie": {
+    "title": "Usamos cookies",
+    "desc": "Usamos cookies para mejorar tu experiencia.",
+    "policy": "Política de privacidad",
+    "accept": "Aceptar",
+    "decline": "Rechazar"
+  }
+}
